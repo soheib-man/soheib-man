@@ -57,7 +57,7 @@ i have technical experiences and interests in the following  :
 - 🌱 I’m currently learning :  GO Language ,  , advanced ip-networking ,  ....
 
 
-- ⚡ Fun fact: i am  20 yo  !
+- ⚡ Fun fact: i am  21 yo  !
 
 <!---
 soheib-man/soheib-man is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
