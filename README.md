@@ -42,8 +42,33 @@
 
 ### Tools
 
-| | |
-| :--- | :--- |
-| **Languages** | <a href="https://www.python.org/"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="24"></a>&nbsp;&nbsp;<a href="https://go.dev/"><img src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" height="24"></a>&nbsp;&nbsp;<a href="https://isocpp.org/"><img src="https://cdn.simpleicons.org/cplusplus/00599C" alt="C++" height="24"></a> |
-| **AI & Vision** | <a href="https://pytorch.org/"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" height="24"></a>&nbsp;&nbsp;<a href="https://www.langchain.com/langgraph"><img src="https://cdn.simpleicons.org/langgraph/26B2A8" alt="LangGraph" height="24"></a>&nbsp;&nbsp;<a href="https://opencv.org/"><img src="https://cdn.simpleicons.org/opencv/5C3EE8" alt="OpenCV" height="24"></a>&nbsp;&nbsp;<a href="https://www.manim.community/"><img src="https://raw.githubusercontent.com/3b1b/manim/master/logo/cropped.png" alt="Manim" height="24"></a> |
-| **Hardware & Backend** | <a href="https://platformio.org/"><img src="https://cdn.simpleicons.org/platformio/FF7F00" alt="PlatformIO" height="24"></a>&nbsp;&nbsp;<a href="https://www.onshape.com/"><img src="https://avatars.githubusercontent.com/u/4764603?v=4" alt="Onshape" height="24"></a>&nbsp;&nbsp;<a href="https://fastapi.tiangolo.com/"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" height="24"></a>&nbsp;&nbsp;<a href="https://www.djangoproject.com/"><img src="https://cdn.simpleicons.org/django/44B78B" alt="Django" height="24"></a>&nbsp;&nbsp;<a href="https://flask.palletsprojects.com/"><img src="https://cdn.simpleicons.org/flask/9CA3AF" alt="Flask" height="24"></a>&nbsp;&nbsp;<a href="https://www.mongodb.com/"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="MongoDB" height="24"></a>&nbsp;&nbsp;<a href="https://www.docker.com/"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" height="24"></a>&nbsp;&nbsp;<a href="https://www.postman.com/"><img src="https://cdn.simpleicons.org/postman/FF6C37" alt="Postman" height="24"></a> |
+<p>
+  <strong>Languages</strong><br>
+  <a href="https://www.python.org/"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="22" align="absmiddle"></a>&nbsp;<code>Python</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://go.dev/"><img src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" height="22" align="absmiddle"></a>&nbsp;<code>Go</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://isocpp.org/"><img src="https://cdn.simpleicons.org/cplusplus/00599C" alt="C++" height="22" align="absmiddle"></a>&nbsp;<code>C++</code>
+</p>
+
+<p>
+  <strong>AI &amp; Vision</strong><br>
+  <a href="https://pytorch.org/"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" height="22" align="absmiddle"></a>&nbsp;<code>PyTorch</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.langchain.com/langgraph"><img src="https://cdn.simpleicons.org/langgraph/26B2A8" alt="LangGraph" height="22" align="absmiddle"></a>&nbsp;<code>LangGraph</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://opencv.org/"><img src="https://cdn.simpleicons.org/opencv/5C3EE8" alt="OpenCV" height="22" align="absmiddle"></a>&nbsp;<code>OpenCV</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.manim.community/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManimCommunity/manim/main/docs/source/_static/manim-logo-sidebar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManimCommunity/manim/main/docs/source/_static/manim-logo-sidebar.svg"><img src="https://raw.githubusercontent.com/ManimCommunity/manim/main/docs/source/_static/manim-logo-sidebar-dark.svg" alt="Manim" height="24" align="absmiddle"></picture></a>
+</p>
+
+<p>
+  <strong>Backend &amp; Infra</strong><br>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" height="22" align="absmiddle"></a>&nbsp;<code>FastAPI</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.djangoproject.com/"><img src="https://cdn.simpleicons.org/django/44B78B" alt="Django" height="22" align="absmiddle"></a>&nbsp;<code>Django</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://flask.palletsprojects.com/"><img src="https://cdn.simpleicons.org/flask/9CA3AF" alt="Flask" height="22" align="absmiddle"></a>&nbsp;<code>Flask</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.mongodb.com/"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="MongoDB" height="22" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.docker.com/"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" height="22" align="absmiddle"></a>&nbsp;<code>Docker</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.postman.com/"><img src="https://cdn.simpleicons.org/postman/FF6C37" alt="Postman" height="22" align="absmiddle"></a>&nbsp;<code>Postman</code>
+</p>
+
+<p>
+  <strong>Hardware &amp; CAD</strong><br>
+  <a href="https://platformio.org/"><img src="https://cdn.simpleicons.org/platformio/FF7F00" alt="PlatformIO" height="22" align="absmiddle"></a>&nbsp;<code>PlatformIO</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.onshape.com/"><img src="https://avatars.githubusercontent.com/u/4764603?v=4" alt="Onshape" height="22" align="absmiddle"></a>&nbsp;<code>Onshape</code>
+</p>
