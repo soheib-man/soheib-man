@@ -1,38 +1,49 @@
-# hey, I'm Soheib 👋
-
-5th-year engineering student messing around with **telecom, AI, and robotics**.
-I like projects that actually touch hardware and networks, not just notebooks.
-
-### what I'm working on right now
-
-My Master's thesis (PFE): getting a **5G SA + Open RAN** testbed (`Open5GS`, `srsRAN`, `USRP B210`, real UE attached, `FlexRIC`) to take plain-English goals and safely adjust radio resources without wrecking latency or throughput. Mostly `Python`, `FastAPI`, `Pydantic`, `InfluxDB`, and `Docker`.
-
-### stuff I work with
-
-- **Telecom & Networks:** 5G SA, Open RAN, signal & audio processing, HF/RF circuits, IoT
-- **AI & Vision:** PyTorch, LangGraph, NLP & transformers, ViT/CCT, OCR, audio & image enhancement
-- **Hardware & Robotics:** STM32, ESP32, PlatformIO, electronics, Onshape / SolidWorks / Fusion 360
-- **Math:** applied math & modeling
-
-### currently learning
-
-- Reinforcement Learning (`Q-learning` and `DQN`)
-- Modern networking & 5G/O-RAN control loops (`A1`, `E2SM-KPM`, `E2SM-RC`)
-
-### tools
-
-<p>
-  <a href="https://www.python.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" height="32"></a>&nbsp;&nbsp;
-  <a href="https://go.dev/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Go_Logo_Blue.svg" alt="Go" height="28"></a>&nbsp;&nbsp;
-  <a href="https://isocpp.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="C++" height="32"></a>&nbsp;&nbsp;
-  <a href="https://pytorch.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Pytorch_logo.png" alt="PyTorch" height="28"></a>&nbsp;&nbsp;
-  <a href="https://www.langchain.com/langgraph"><img src="https://cdn.simpleicons.org/langgraph/26B2A8" alt="LangGraph" height="32"></a>&nbsp;&nbsp;
-  <a href="https://opencv.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" alt="OpenCV" height="32"></a>&nbsp;&nbsp;
-  <a href="https://platformio.org/"><img src="https://cdn.simpleicons.org/platformio/FF7F00" alt="PlatformIO" height="32"></a>&nbsp;&nbsp;
-  <a href="https://www.onshape.com/"><img src="https://avatars.githubusercontent.com/u/4764603?v=4" alt="Onshape" height="32"></a>&nbsp;&nbsp;
-  <a href="https://www.djangoproject.com/"><img src="https://static.djangoproject.com/img/logos/django-logo-positive.svg" alt="Django" height="26"></a>&nbsp;&nbsp;
-  <a href="https://flask.palletsprojects.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" alt="Flask" height="28"></a>&nbsp;&nbsp;
-  <a href="https://www.mongodb.com/"><img src="https://webassets.mongodb.com/_com_assets/cms/mongodb_logo1-76twgcu2dm.png" alt="MongoDB" height="28"></a>&nbsp;&nbsp;
-  <a href="https://www.postman.com/"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" height="32"></a>&nbsp;&nbsp;
-  <a href="https://www.manim.community/"><img src="https://raw.githubusercontent.com/3b1b/manim/master/logo/cropped.png" alt="Manim" height="30"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img alt="Hey, I'm Soheib — Telecom, AI & Robotics" src="./assets/header-dark.svg" width="100%">
+  </picture>
 </p>
+
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <h3>Working on right now (PFE)</h3>
+      <p>
+        Getting a real <b>5G SA + Open RAN</b> testbed (<code>Open5GS</code>, <code>srsRAN</code>, <code>USRP B210</code>, live COTS UE, <code>FlexRIC</code>) to take plain-English goals and adjust radio resources safely without breaking latency or throughput.
+      </p>
+      <p>
+        Built around <code>Python</code>, <code>FastAPI</code>, <code>Pydantic</code>, <code>InfluxDB</code>, and <code>Docker</code>.
+      </p>
+    </td>
+    <td width="46%" valign="top">
+      <h3>Currently learning</h3>
+      <ul>
+        <li>Reinforcement Learning (<code>Q-learning</code> &amp; <code>DQN</code>)</li>
+        <li>Modern networking &amp; 5G/O-RAN loops (<code>A1</code>, <code>E2SM-KPM</code>, <code>E2SM-RC</code>)</li>
+      </ul>
+      <h3>Interests</h3>
+      <p>
+        RF &amp; signal processing · deep learning &amp; CV (<code>ViT</code>, <code>CCT</code>, <code>OCR</code>, audio/image gen) · embedded robotics (<code>STM32</code>, <code>ESP32</code>, <code>Onshape</code>) · applied math
+      </p>
+    </td>
+  </tr>
+</table>
+
+### Selected public repos
+
+| Project | Stack | What it is |
+| :--- | :--- | :--- |
+| **[keyfob-rf-OOK-decoding-with-Gnuradio](https://github.com/soheib-man/keyfob-rf-OOK-decoding-with-Gnuradio)** | GNU Radio, RF | Decoding OOK keyfob RF signals from raw captures |
+| **[iiot-gateway](https://github.com/soheib-man/iiot-gateway)** | C++, ESP32-S3 | Industrial IoT gateway with an Edge / Fog / Cloud setup |
+| **[reverse-proxy-from-scratch-in-go-lang](https://github.com/soheib-man/reverse-proxy-from-scratch-in-go-lang)** | Go, Networking | Reverse proxy written from scratch in Go |
+| **[cct-weed-detection](https://github.com/soheib-man/cct-weed-detection)** | PyTorch, CV | Compact Convolutional Transformer (CCT) vision pipeline |
+
+### Tools
+
+| | |
+| :--- | :--- |
+| **Languages** | <a href="https://www.python.org/"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" height="24"></a>&nbsp;&nbsp;<a href="https://go.dev/"><img src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" height="24"></a>&nbsp;&nbsp;<a href="https://isocpp.org/"><img src="https://cdn.simpleicons.org/cplusplus/00599C" alt="C++" height="24"></a> |
+| **AI & Vision** | <a href="https://pytorch.org/"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" height="24"></a>&nbsp;&nbsp;<a href="https://www.langchain.com/langgraph"><img src="https://cdn.simpleicons.org/langgraph/26B2A8" alt="LangGraph" height="24"></a>&nbsp;&nbsp;<a href="https://opencv.org/"><img src="https://cdn.simpleicons.org/opencv/5C3EE8" alt="OpenCV" height="24"></a>&nbsp;&nbsp;<a href="https://www.manim.community/"><img src="https://raw.githubusercontent.com/3b1b/manim/master/logo/cropped.png" alt="Manim" height="24"></a> |
+| **Hardware & Backend** | <a href="https://platformio.org/"><img src="https://cdn.simpleicons.org/platformio/FF7F00" alt="PlatformIO" height="24"></a>&nbsp;&nbsp;<a href="https://www.onshape.com/"><img src="https://avatars.githubusercontent.com/u/4764603?v=4" alt="Onshape" height="24"></a>&nbsp;&nbsp;<a href="https://fastapi.tiangolo.com/"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" height="24"></a>&nbsp;&nbsp;<a href="https://www.djangoproject.com/"><img src="https://cdn.simpleicons.org/django/44B78B" alt="Django" height="24"></a>&nbsp;&nbsp;<a href="https://flask.palletsprojects.com/"><img src="https://cdn.simpleicons.org/flask/9CA3AF" alt="Flask" height="24"></a>&nbsp;&nbsp;<a href="https://www.mongodb.com/"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="MongoDB" height="24"></a>&nbsp;&nbsp;<a href="https://www.docker.com/"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" height="24"></a>&nbsp;&nbsp;<a href="https://www.postman.com/"><img src="https://cdn.simpleicons.org/postman/FF6C37" alt="Postman" height="24"></a> |
