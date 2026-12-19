@@ -19,7 +19,7 @@ I build systems where **wireless networks, machine learning, and embedded hardwa
 
 - **Telecommunications & Networking:** 5G Standalone & Open RAN, IP networking, signal & audio processing, RF / HF circuits, IoT
 - **AI & Computer Vision:** Machine learning, deep learning, NLP & transformers, intent-driven agents, ViT / CCT, OCR, generative audio & image enhancement
-- **Robotics & Embedded Systems:** Electronics, 3D CAD (`SolidWorks`, `Fusion 360`), `STM32`, `ESP32`, `Arduino`, learning `FPGA`
+- **Robotics & Embedded Systems:** Electronics, 3D CAD (`SolidWorks`, `Fusion 360`), `STM32`, `ESP32`, `Arduino`
 - **Foundations:** Applied mathematics & systems modeling
 
 ---
@@ -60,6 +60,6 @@ I build systems where **wireless networks, machine learning, and embedded hardwa
 
 ### Currently Learning
 
-- **Go** & advanced IP networking
-- **O-RAN control loops** (`A1` / `E2SM-KPM` / `E2SM-RC`) & reliable agentic workflows
-- **FPGA** digital design
+- **Reinforcement Learning** (Q-Learning & DQN)
+- **Modern Networking & 5G / Open RAN** (`5G SA`, `A1` / `E2SM-KPM` / `E2SM-RC` control loops)
+- **Reliable Agentic Workflows** for network automation
